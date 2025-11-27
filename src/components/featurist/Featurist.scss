@@ -1,0 +1,19 @@
+.btnF {
+	background: conic-gradient(
+		from 179.42deg at 47.87% -110.87%,
+		#1adbe3 -25.84deg,
+		#7001d3 0.27deg,
+		#fe6272 22.53deg,
+		#bd38ff 127.5deg,
+		#1752ca 196.87deg,
+		#1adbe3 334.16deg,
+		#7001d3 360.27deg
+	);
+
+	border: 1px solid transparent;
+
+	border-image-slice: 1;
+
+	box-shadow: 0px 30px 60px 0px #00000040;
+	backdrop-filter: blur(10px);
+}

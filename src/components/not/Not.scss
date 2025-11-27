@@ -1,0 +1,12 @@
+.btn {
+	background: linear-gradient(
+		180deg,
+		rgb(15, 9, 9) 0%,
+		rgba(0, 0, 0, 0.945) 20.17%,
+		rgba(0, 0, 0, 0.288) 100%
+	);
+	border: 1px solid #00000066;
+	box-shadow: 0px 30px 60px 0px #00000040;
+
+	backdrop-filter: blur(90px);
+}

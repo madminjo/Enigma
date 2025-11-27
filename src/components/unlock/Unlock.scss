@@ -1,0 +1,36 @@
+.btn1s {
+	background: conic-gradient(
+		from 179.42deg at 47.87% -110.87%,
+		#1adbe3 -25.84deg,
+		#7001d3 0.27deg,
+		#fe6272 22.53deg,
+		#bd38ff 127.5deg,
+		#1752ca 196.87deg,
+		#1adbe3 334.16deg,
+		#7001d3 360.27deg
+	);
+	border: 1px solid;
+	border-image-source: linear-gradient(
+		180deg,
+		#ffffff 0%,
+		rgba(255, 255, 255, 0.4) 100%
+	);
+	backdrop-filter: blur(10px);
+}
+.btn2s {
+background: rgba(0, 0, 0, 0.5);
+border: 1px solid;
+
+border-image-source: linear-gradient(0deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.07)),
+linear-gradient(35.22deg, rgba(255, 255, 255, 0) 33.61%, #FFFFFF 89.19%);
+
+backdrop-filter: blur(20px);
+
+box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.1);
+
+box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.05);
+
+box-shadow: 0px 1px 0px 0px rgba(0, 0, 0, 0.05);
+
+}
+

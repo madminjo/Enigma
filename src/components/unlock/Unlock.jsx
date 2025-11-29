@@ -5,7 +5,7 @@ import './Unlock.scss'
 const Unlock = () => {
 	return (
 		<div className='flex items-center mt-16  justify-center'>
-			<div className='flex flex-col gap-14 translate-x-29'>
+			<div className='flex flex-col gap-14 translate-x-12'>
 				<h2 className='Untitle max-w-[520px] text-5xl font-medium text-white'>
 					Unlock Your Coding Potential with Enigma <span>Code-ai</span>{' '}
 				</h2>
@@ -19,11 +19,13 @@ const Unlock = () => {
 					<button className='btn2s py-3 px-16 flex text-base text-white rounded-4xl gap-4'>Get Started <img src="/left.svg" alt="" /> </button>
 				</div>
 			</div>
-			<div className='image translate-x-57'>
-				<img className='w-[1000px] h-[670px]' src='/unlock.png' alt='' />
+			<div className='image translate-x-15'>
+				<img className='w-[800px] h-[650px]' src='/unlock.png' alt='' />
 			</div>
 		</div>
 	)
 }
 
+
+ 
 export default Unlock

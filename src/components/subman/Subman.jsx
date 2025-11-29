@@ -24,7 +24,7 @@ const Subman = () => {
 					</button>
 				</div>
 				<div className='flex justify-center items-center'>
-					<div className='block1s border border-gray-600 rounded-2xl p-8 flex flex-col gap-8 bg-gray-900'>
+					<div className='block1s translate-x-12 border border-gray-600 rounded-2xl py-8 pr-12 pl-9 flex flex-col gap-8 bg-gray-900'>
 						<div className='flex flex-col gap-6'>
 							<h3 className='text-2xl text-white font-medium'>Free</h3>
 							<p className='text-gray-400 max-w-[390px]'>
@@ -62,15 +62,15 @@ const Subman = () => {
 							</button>
 						</div>
 					</div>
-					<div className='block2s border border-gray-600 rounded-2xl p-8 flex flex-col gap-8 bg-gray-900'>
+					<div className='block2s z-8 border-blue-400 border-4 rounded-2xl p-8 flex flex-col gap-8 bg-gray-900'>
 						<div className='flex flex-col gap-6'>
-							<h3 className='text-2xl text-green-300 font-medium'>Pro</h3>
+							<h3 className='text-2xl text-blue-400 font-medium'>Pro</h3>
 							<p className='text-gray-400 max-w-[390px]'>
 								Unlock a new level of your personal productivity.
 							</p>
 							<div className='flex gap-4 items-center'>
 								<span className='text-4xl flex items-center gap-2 text-white'>
-									$10 <span className='text-base text-gray-4001'>/ month</span>
+									$8 <span className='text-base text-gray-4001'>/ month</span>
 								</span>
 								<button className='text-white py-1 px-3 bg-green-400 rounded-4xl items-center flex justify-center'>
 									-20%
@@ -125,7 +125,7 @@ const Subman = () => {
 							</button>
 						</div>
 					</div>
-					<div className='block3s border border-gray-600 rounded-2xl p-8 flex flex-col gap-8 bg-gray-900'>
+					<div className='block3s -translate-x-8 border border-gray-600 rounded-2xl py-8 pl-18 flex flex-col gap-8 bg-gray-900'>
 						<div className='flex flex-col gap-6'>
 							<h3 className='text-2xl text-white font-medium'>Team</h3>
 							<p className='text-gray-400 max-w-[390px]'>
@@ -169,9 +169,9 @@ const Subman = () => {
 						</div>
 					</div>
 				</div>
-				<div className=' rounded-2xl border bg-gray-600 py-4 px-5 border-gray-800 flex items-center gap-4'>
-					<h3 className='text-gray-800 text-base'>Want enterprise features?</h3>{' '}
-					<h4 className='text-white text-base'>Tell us more</h4>{' '}
+				<div className=' rounded-2xl border bg-gray-900 py-4 px-5 border-gray-900 flex items-center gap-4'>
+					<h3 className='text-gray-700 text-base'>Want enterprise features?</h3>{' '}
+					<h4 className='text-gray-600 text-base'>Tell us more</h4>{' '}
 					<img src='/left.svg' alt='' />
 				</div>
 			</div>

@@ -3,7 +3,7 @@ import './Header.scss'
 
 const Header = () => {
 	return (
-		<div className='flex items-center justify-between py-8'>
+		<div className='flex items-center justify-between py-8 px-12'>
 			<div className='flex gap-2 font-bold'>
 				<Link to='/' className='flex gap-2 font-bold'>
 					<img width={32} height={32} src='/logo.svg' alt='' />

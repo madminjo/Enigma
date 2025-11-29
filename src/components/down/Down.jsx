@@ -16,7 +16,7 @@ const Down = () => {
 					Download on Mac
 				</button>
 			</div>
-			<img className='py-8 w-[890px] h-[570px]' src='/unlock.png' alt='' />
+			<img className='py-8 w-[1000px] h-[770px]' src='/unlock.png' alt='' />
 		</div>
 	)
 }

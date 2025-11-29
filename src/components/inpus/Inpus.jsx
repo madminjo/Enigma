@@ -1,11 +1,11 @@
 import React from 'react'
+import './Inpus.scss'
 
 const Inpus = () => {
 	return (
 		<div className="w-full mt-24  pt-16 pb-10">
 			<div className="max-w-[1440px] m-auto px-6 flex justify-between items-start">
 
-				{/* Левая часть — текст */}
 				<div className="max-w-[500px] flex flex-col gap-4">
 					<h2 className="text-white text-4xl font-bold">
 						Subscribe to our newsletter
@@ -16,15 +16,14 @@ const Inpus = () => {
 					</p>
 				</div>
 
-				{/* Правая часть — форма */}
 				<div className="max-w-[480px] flex flex-col gap-4">
-					<div className="flex items-center bg-black/40 border border-gray-700 rounded-xl p-2 w-full">
+					<div className="flex items-center rounded-xl p-2 gap-2">
 						<input
 							type="text"
 							placeholder="Enter your email"
-							className="flex-1 bg-transparent text-white px-3 py-2 focus:outline-none"
+							className="muzIn flex-1 rounded-md text-white px-3 py-2 "
 						/>
-						<button className="px-6 py-2 bg-white text-black font-semibold rounded-lg hover:bg-gray-200 transition">
+						<button className="bnt text-white px-6 py-2  font-semibold rounded-lg ">
 							Subscribe
 						</button>
 					</div>
